@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Data Meals Visualization
 
-## Getting Started
+**A Data-Driven Platform for Meal Information and Visualization.**
 
-First, run the development server:
+Aplikasi berbasis web untuk mengelola, mengeksplorasi, dan memvisualisasikan data makanan melalui dashboard yang interaktif.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[Live Demo](http://data-meals-visualization.vercel.app/) · [GitHub Repository](https://github.com/Veloxium/data-meals-visualization)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tentang Project
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Data Meals Visualization** merupakan aplikasi berbasis web yang menyediakan platform terpusat untuk mengakses dan memvisualisasikan informasi terkait data makanan.
 
-## Learn More
+Aplikasi ini dilengkapi dengan sistem Authentication dan Dashboard Administrator yang memungkinkan pengguna dengan hak akses tertentu untuk mengakses serta mengelola data melalui antarmuka yang terstruktur.
 
-To learn more about Next.js, take a look at the following resources:
+Tujuan utama project ini adalah mempermudah akses, pemahaman, dan analisis data makanan melalui penyajian informasi dalam bentuk visualisasi data.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Fitur Utama
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Authentication** — Sistem login dan autentikasi pengguna.
+- **Dashboard** — Tampilan terpusat untuk melihat informasi terkait data makanan.
+- **Data Visualization** — Menyajikan data makanan dalam format visual yang terstruktur dan mudah dipahami.
+- **Data Management** — Mengakses dan mengelola data aplikasi.
+- **Responsive Interface** — Antarmuka yang dioptimalkan untuk perangkat desktop maupun mobile.
 
-## Deploy on Vercel
+## Demo Account
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Gunakan akun berikut untuk mengakses Dashboard Administrator:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Informasi | Detail |
+|---|---|
+| Role | Administrator |
+| Email | `admin@example.com` |
+| Password | `password123` |
+
+> **Catatan:** Akun administrator ini merupakan akun demo default yang dibuat melalui Prisma database seed. Akun hanya dibuat apabila email tersebut belum terdaftar di database.
+
+Demi keamanan, disarankan untuk mengganti password default sebelum aplikasi digunakan dalam lingkungan production.
+
+## Live Preview
+
+[Data Meals Visualization](http://data-meals-visualization.vercel.app/)
+
+---
+
+**Data Meals Visualization**  
+*Making Meal Data More Accessible Through Visualization.*
